@@ -5,7 +5,7 @@
 Not every research should look like when Bill Gates invented Windows or even when Oppenheimer invented atomic bomb. Social research is simply about evaluating current social phenomena based on past social theories. It can be either general or special event, as long as there is a human inside.
 
 
-### What do a research consists of?
+### How does it look?
 Research can be classified as basic research (for academicians) or applied research (for practitioners). Both of them usually have these components:
 1. Identifying phenomena.
 2. Proposing questions.
