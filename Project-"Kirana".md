@@ -1,11 +1,11 @@
 # Contexts
 
 
-### What is social research? (Definition)
+### What is social research?
 Not every research should look like when Bill Gates invented Windows or even when Oppenheimer invented atomic bomb. Social research is simply about evaluating current social phenomena based on past social theories. It can be either general or special event, as long as there is a human inside.
 
 
-### What do a research consists of? (Characteristic)
+### What do a research consists of?
 Research can be classified as basic research (for academicians) or applied research (for practitioners). Both of them usually have these components:
 1. Identifying phenomena.
 2. Proposing questions.
@@ -21,7 +21,7 @@ Research can be classified as basic research (for academicians) or applied resea
 9. Reporting research.
 
 
-### Do we have to research? (Alternative)
+### Do we have to research?
 According to Neuman (2013), some sources of information that we usually use are:
 
 **1. Personal experience and common sense:**
@@ -37,7 +37,7 @@ According to Neuman (2013), some sources of information that we usually use are:
 > We may have our own beliefs and values, but these are personal. We cannot argue with these things universally, to prevent excuses on glorifying ones to others.
 
 
-### Why we do research? (Necessity)
+### Why we do research?
 We do research because social research produces "real science", which are one of the types of sciences based on Neuman (2013):
 
 **1. Junk science:**
@@ -50,7 +50,7 @@ We do research because social research produces "real science", which are one of
 > Real science comes from scientific community. In the social research context, real science is a collective contribution of how we look the world. It is based on the evaluation of the reality of social events.
 
 
-### Who is social researcher? (Identification)
+### Who is social researcher?
 >I decided long ago
 >Never to walk in anyone's shadows  
 >If I fail, if I succeed  
