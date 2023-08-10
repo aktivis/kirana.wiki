@@ -51,7 +51,7 @@ We do research because social research produces "real science", which are one of
 
 
 ### Who is social researcher?
->I decided long ago
+>I decided long ago  
 >Never to walk in anyone's shadows  
 >If I fail, if I succeed  
 >At least I'll live as I believe  
